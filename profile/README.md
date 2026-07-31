@@ -13,7 +13,7 @@ We build every day something new and also maintaining our own open source projec
 
 - [OrangLib](https://github.com/Orang-Studio/OrangLib) - A minecraft modpacks library hosted on [modpacks.oranges.lt](https://modpacks.oranges.lt/)
 - [OrangLauncher](https://github.com/Orang-Studio/OrangLaunch) - Minecraft Legacy launcher with moderner ui and more advanced
-- [OrangBooster](https://github.com/Orang-Studio/OrangBooster) - Windows systems 10/11 Booster to clean microslops shit
+- [OrangBooster](https://github.com/Orang-Studio/OrangBooster) - Windows systems 10/11 Booster to clean microslops sh*t
 - [InstaDownload](https://github.com/Orang-Studio/InstaDownload) - Instagram media downloader
 - [OrangWallpaper](https://github.com/Orang-Studio/OrangWallpapers) - Unactivated Windows wallpaper changer and theme
 
