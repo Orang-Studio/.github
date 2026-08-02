@@ -11,7 +11,6 @@ Welcome to Oranges github! <img src="https://github.com/user-attachments/assets/
 
 We build every day something new and also maintaining our own open source projects like:
 
-- [OrangLib](https://github.com/Orang-Studio/OrangLib) - A minecraft modpacks library hosted on [modpacks.oranges.lt](https://modpacks.oranges.lt/)
 - [OrangLauncher](https://github.com/Orang-Studio/OrangLaunch) - Minecraft Legacy launcher with moderner ui and more advanced
 - [OrangBooster](https://github.com/Orang-Studio/OrangBooster) - Windows systems 10/11 Booster to clean microslops sh*t
 - [InstaDownload](https://github.com/Orang-Studio/InstaDownload) - Instagram media downloader
