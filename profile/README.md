@@ -1,11 +1,11 @@
-<h1 align="center">Orang Studio GitHub</h1>
+<h1 align="center">OrangStudio GitHub</h1>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/4729dc5a-175f-4cd0-b9cc-55881b515efc" alt="orange">
 </p>
 
 
-Welcome to Oranges github! <img src="https://github.com/user-attachments/assets/4729dc5a-175f-4cd0-b9cc-55881b515efc" height="16" />  We create software and servers for you since 2019 and we also make plugins and cool events. Two main creators of this group are **adasjusk** the founder of this organization and the second operator of the organization is vakarux. We now host **6 servers** and most of them are fun and also we have our discord 🗨️ group named **Oranges** and we plan on creating tutorials on operating systems 💻 and fun stuff. Also we offer our stuff for free and without ads because we study what is best and we work in somewhat similar format like videolan <img src="https://github.com/user-attachments/assets/35293b9d-4fc3-46c3-a3a8-0c921eebb225" height="16" /> org and winrar studio.
+Welcome to Oranges github! <img src="https://github.com/user-attachments/assets/4729dc5a-175f-4cd0-b9cc-55881b515efc" height="16" />  We create software and servers for you since 2019 and we also make plugins and cool events. Two main creators of this group are **adasjusk** the founder of this organization and the second operator of the organization is vakarux. We now host **4 servers** and most of them are fun and also we have our discord 🗨️ group named **Oranges** and we plan on creating tutorials on operating systems 💻 and fun stuff. Also we offer our stuff for free and without ads because we study what is best and we work in somewhat similar format like videolan <img src="https://github.com/user-attachments/assets/35293b9d-4fc3-46c3-a3a8-0c921eebb225" height="16" /> org and winrar studio.
 
 ### 🦦 Contributing to the ecosystem
 
