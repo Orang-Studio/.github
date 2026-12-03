@@ -30,3 +30,5 @@ This is our stars from [InstaDownload](https://github.com/Orang-Studio/InstaDown
 ### 🧩 Maze
 
 Our organization has so called **roadmap**, like you may have in OrangTask! So we made up a planned task list in [oranges.lt/roadmap](https://oranges.lt/roadmap) 🗺. If you want to make that map bigger you can join our discord and write suggestion! 
+
+### If you want to go back to OrangStudio community repos: [github.com/OrangLT](https://github.com/OrangLT)
